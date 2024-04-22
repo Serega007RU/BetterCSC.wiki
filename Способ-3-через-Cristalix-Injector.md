@@ -1,4 +1,4 @@
-1. Закиньте из архива содержимое папки Xenoceal на диск C:\   
+1. Из архива распакуйте папку Xenoceal на диск C:\   
 (для loader.dll скидывайте моды в папку C:\cristalix-mods)
 2. [Скачайте](https://github.com/asyncdargen/cristalix-injector/raw/master/out/injector.exe) Cristalix Injector
 3. Выберите файл .dll (Choose DLL)
