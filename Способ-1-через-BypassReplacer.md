@@ -4,4 +4,4 @@
 
 Информационные ссылки (для продвинутых):   
 Источник и исходный код: https://github.com/Serega007RU/BypassReplacer   
-Авторы: @asyncdargen NANO и @Serega007RU
+Авторы: [@asyncdargen](https://github.com/asyncdargen/) NANO и [@Serega007RU](https://github.com/Serega007RU/)
