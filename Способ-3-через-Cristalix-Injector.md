@@ -1,6 +1,8 @@
-1. [Скачайте](https://github.com/asyncdargen/cristalix-injector/raw/master/out/injector.exe) Cristalix Injector
-2. Выберите dll (Choose DLL)
-3. Нажмите INJECT
+1. Закиньте из архива содержимое папки Xenoceal на диск C:\   
+(для loader.dll скидывайте моды в папку C:\cristalix-mods)
+2. [Скачайте](https://github.com/asyncdargen/cristalix-injector/raw/master/out/injector.exe) Cristalix Injector
+3. Выберите файл .dll (Choose DLL)
+4. Нажмите INJECT
 
 Примечания:   
 Игра уже должна быть запущена и вы должны находиться на сервере во время инжекта   
