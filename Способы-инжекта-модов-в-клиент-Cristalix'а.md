@@ -10,3 +10,13 @@
 
 [Способ 4 через Extreme Injector](https://github.com/Serega007RU/BetterCSC/wiki/Способ-4-через-Extreme-Injector)
 
+
+   <br><br>   
+
+
+Информационные ссылки (для продвинутых):      <br>   
+ModLoader.dll, источник: https://discord.gg/tU7DSf9M24, автор: NULLPOINTER   <br>
+
+NANODLL.dll, источник: https://discord.gg/yq5tpP6vBS, автор: NANO & Xenoceal, исходный код: https://drive.google.com/file/d/16a7sBpayI7WNvjKIs8ZUecPkXVECxed6/view?usp=sharing   <br>   
+
+loader.dll, источник и исходный код: https://github.com/asyncdargen/cristalix-mod-loader, автор: asyncdargen
