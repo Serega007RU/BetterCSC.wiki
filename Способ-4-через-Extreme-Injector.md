@@ -1,9 +1,7 @@
 1. Из архива распакуйте папку Xenoceal на диск C:\   
 (для loader.dll скидывайте моды в папку C:\cristalix-mods)
 2. [Скачайте](https://github.com/master131/ExtremeInjector/releases) Extreme Injector
-3. Закиньте из архива содержимое папки Xenoceal на диск C:\   
-(для loader.dll скидывайте моды в папку C:\cristalix-mods)
-4. Откройте Extreme Injector и настройте его следующим образом
+3. Откройте Extreme Injector и настройте его следующим образом
 ![](https://i.imgur.com/zB87InZ.jpg)
 <br>
 
