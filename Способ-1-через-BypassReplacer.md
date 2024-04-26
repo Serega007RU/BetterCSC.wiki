@@ -2,7 +2,7 @@
 2. Запустите BypassReplacer
 3. Запустите кристаликс   
 
-<br>
+   <br><br>   
 
 Информационные ссылки (для продвинутых):   
 Источник и исходный код: https://github.com/Serega007RU/BypassReplacer   
