@@ -1,4 +1,5 @@
-1. Из архива распакуйте папку cristalix-mods на диск C:\
+1. Из [архива](https://github.com/Serega007RU/BetterCSC/releases) распакуйте папку cristalix-mods на диск C:\   
+(по желанию в эту папку можете и другие моды закинуть написанные для Cristalix)
 2. [Скачайте](https://github.com/asyncdargen/cristalix-injector/raw/master/out/injector.exe) Cristalix Injector
 3. Выберите файл .dll (Choose DLL)
 4. Нажмите INJECT
