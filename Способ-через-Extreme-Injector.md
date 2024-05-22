@@ -1,4 +1,4 @@
-1. Из архива распакуйте папку Xenoceal на диск C:\
+1. Из архива распакуйте папку cristalix-mods на диск C:\
 2. [Скачайте](https://github.com/master131/ExtremeInjector/releases) Extreme Injector
 3. Откройте Extreme Injector и настройте его следующим образом
 ![](https://i.imgur.com/zB87InZ.jpg)
