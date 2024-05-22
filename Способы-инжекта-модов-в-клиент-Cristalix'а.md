@@ -2,7 +2,7 @@
 **Пароль** от архива: 2024
 
 
-[Способ 1 через Extreme Injector](https://github.com/Serega007RU/BetterCSC/wiki/Способ-через-Extreme-Injector) (самый лёгкий)
+[Способ 1 через Extreme Injector](https://github.com/Serega007RU/BetterCSC/wiki/Способ-через-Extreme-Injector)
 
 [Способ 2 через ProcessHacker](https://github.com/Serega007RU/BetterCSC/wiki/Способ-через-ProcessHacker)
 
