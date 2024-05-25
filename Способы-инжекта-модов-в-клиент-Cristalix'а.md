@@ -15,4 +15,4 @@
 
 
 Информационные ссылки (для продвинутых):      <br>   
-loader.dll, источник и исходный код: https://github.com/asyncdargen/cristalix-mod-loader, автор: [@asyncdargen](https://github.com/asyncdargen/)   <br>   
+loader.dll, источник и исходный код (первоначальной версии): https://github.com/asyncdargen/cristalix-mod-loader, автор: [@asyncdargen](https://github.com/asyncdargen/), соавторы: Serega007, forward   <br>   
