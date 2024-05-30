@@ -1,3 +1,5 @@
+## (на текущий момент данный способ не работает!)   
+
 1. Из [архива](https://github.com/Serega007RU/BetterCSC/releases) распакуйте папку cristalix-mods на диск C:\   
 (по желанию в эту папку можете и другие моды закинуть написанные для Cristalix)
 2. [Скачайте](https://github.com/master131/ExtremeInjector/releases) и откройте Extreme Injector
