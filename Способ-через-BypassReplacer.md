@@ -8,3 +8,4 @@
 
 Информационные ссылки (для продвинутых):   
 Источник и исходный код: https://github.com/Serega007RU/BypassReplacer   
+Авторы: drazz, [@NANO](https://github.com/volinaiivgames), [@Serega007RU](https://github.com/Serega007RU/)
