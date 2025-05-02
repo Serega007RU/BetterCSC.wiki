@@ -1,5 +1,7 @@
+<!---
 Для начала [скачайте архив](https://github.com/Serega007RU/BetterCSC/releases/), в нём содержатся мод и файлы что вам понадобятся для запуска   
 **Пароль** от архива: 2024
+-->
 
 [Способ 1 через BypassReplacer](https://github.com/Serega007RU/BetterCSC/wiki/Способ-через-BypassReplacer)
 
